@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-spanner
-  version: "3.72.2"
+  version: "3.72.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 8173c4125a60329349a5efa9fe8554e14981ee1ec1a429670c34c68c84a3afc9
+  sha256: c9852733b263f73bae98c5b0feb629489a35f15223448e397a0d949d53f51991
 
 build:
   number: 0
